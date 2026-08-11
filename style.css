@@ -1,0 +1,50 @@
+body {
+  background: #f5f6f7;
+}
+
+.chart-scroll {
+  overflow-x: auto;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  background: white;
+  padding: 10px;
+
+}
+
+svg {
+  font-size: 12px;
+}
+
+.trip-label {
+  pointer-events: none;
+  fill: white;
+  font-size: 10px;
+}
+
+.axis path,
+.axis line {
+  stroke: #999;
+}
+
+.chart-wrapper {
+  display: flex;
+  width: 100%;
+}
+
+.y-axis-container {
+  flex: 0 0 160px;
+  overflow: hidden;
+  border-right: 1px solid #ddd;
+  background: white;
+  z-index: 2;
+}
+
+.x-scroll-container {
+  overflow-x: auto;
+  overflow-y: hidden;
+  flex: 1;
+}
+
+svg {
+  font-size: 12px;
+}
